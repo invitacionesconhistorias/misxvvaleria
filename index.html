@@ -501,7 +501,7 @@ document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('show'))r
 
 /* confirmación */
 let asisteVal='';
-function pickOpt(b){document.querySelectorAll('.opt').forEach(o=>{o.classList.remove('sel');o.setAttribute('aria-checked','false');});b.classList.add('sel');b.setAttribute('aria-checked','true');asisteVal=b.dataset.v;$('cantWrap').hidden=!(PASES>1&&asisteVal.startsWith('Sí'));}
+function pickOpt(b){document.querySelectorAll('.opt').forEach(o=>{o.classList.remove('sel');o.setAttribute('aria-checked','false');});b.classList.add('sel');b.setAttribute('aria-checked','true');asisteVal=b.dataset.v;$('cantWrap').hidden=!((PASES>1||LIBRE)&&asisteVal.startsWith('Sí'));}
 function enviarConfirmacion(){const nombre=$('confNombre').value.trim(),mensaje=$('confMensaje').value.trim(),msg=$('confMsg');
   if(!nombre){msg.textContent='Escribe tu nombre para confirmar.';return;}
   if(!asisteVal){msg.textContent='Elige si asistirás o no.';return;}
@@ -512,7 +512,7 @@ Nombre: ${nombre}`;
 Invitación: ${INVITADO}${PASES?` (${PASES} ${PASES==1?'pase':'pases'})`:''}`;
   texto+=`
 Respuesta: ${asisteVal}`;
-  if(asisteVal.startsWith('Sí')&&PASES>1)texto+=`
+  if(asisteVal.startsWith('Sí')&&(PASES>1||LIBRE))texto+=`
 Asistirán: ${$('confCant').value}`;
   if(mensaje)texto+=`
 Mensaje: ${mensaje}`;
@@ -521,8 +521,10 @@ Mensaje: ${mensaje}`;
 /* etiqueta personalizada: ?n=Nombre&p=2 */
 const QS=new URLSearchParams(location.search);const INVITADO=(QS.get('n')||'').trim();const PASES=Math.max(0,parseInt(QS.get('p')||'0',10)||0);
 if(INVITADO||PASES){$('pase').hidden=false;$('paseNombre').textContent=INVITADO||'Ti';{const L=(INVITADO||'').length;$('paseNombre').style.setProperty('--nf',L>34?'4.6cqw':L>26?'5.2cqw':L>18?'6cqw':L>12?'7cqw':'8cqw');}$('paseNum').textContent=PASES||1;$('paseTxt').textContent=(PASES||1)==1?'PASE':'PASES';
-  if(INVITADO)$('confNombre').value=INVITADO;}
-(function(){const s=$('confCant');for(let i=1;i<=Math.max(PASES,1);i++){const o=document.createElement('option');o.value=i;o.textContent=i+(i==1?' persona':' personas');s.appendChild(o);}s.value=Math.max(PASES,1);})();
+  if(INVITADO)$('confNombre').value=INVITADO;
+  if(!PASES){const pp=$('paseNum').closest('.pp');if(pp)pp.style.display='none';}}
+const LIBRE=!!INVITADO&&!PASES;
+(function(){const s=$('confCant');for(let i=1;i<=(LIBRE?12:Math.max(PASES,1));i++){const o=document.createElement('option');o.value=i;o.textContent=i+(i==1?' persona':' personas');s.appendChild(o);}s.value=LIBRE?1:Math.max(PASES,1);})();
 
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}}),{threshold:.12});
 document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
