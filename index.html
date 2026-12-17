@@ -297,6 +297,12 @@ section{position:relative;container-type:inline-size}
 .galhead{position:relative;z-index:0;margin:0 auto 5cqw}
 .galhead::before{content:"";position:absolute;z-index:-1;inset:-3cqw 2%;background:radial-gradient(ellipse at center,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 45%,rgba(255,255,255,.55) 63%,rgba(255,255,255,0) 76%);filter:blur(2cqw);pointer-events:none}
 .galhead .sub{margin:0;font-size:4.5cqw;color:#4a4636;font-weight:700}
+.resq{position:absolute;z-index:1;width:35cqw;aspect-ratio:269/259;background:url(rosas.webp) center/contain no-repeat;pointer-events:none;filter:drop-shadow(0 .6cqw 1cqw rgba(90,60,40,.18))}
+.resq.tr{top:-2cqw;right:-3cqw}
+.resq.tl{top:-2cqw;left:-3cqw;transform:scaleX(-1)}
+.resq.bl{bottom:-2cqw;left:-3cqw;transform:rotate(180deg)}
+.resq.br{bottom:-2cqw;right:-3cqw;transform:scaleY(-1)}
+.hero,.lpic{overflow:hidden}
 </style>
 </head>
 <body class="locked">
@@ -311,7 +317,7 @@ section{position:relative;container-type:inline-size}
 <div id="fx"></div>
 
 <main id="content">
-  <section class="hero" id="hero" role="img" aria-label="Yóselin Valeria sonriendo con su vestido verde pistacho"></section>
+  <section class="hero" id="hero" role="img" aria-label="Yóselin Valeria sonriendo con su vestido verde pistacho"><i class="resq tr" aria-hidden="true"></i><i class="resq tl" aria-hidden="true"></i></section>
   <section class="calsec ffoto reveal" aria-label="Frase de Yóselin Valeria sobre su foto">
     <div class="fftop">
       <p class="t rv">Como las flores que se abren con la luz de un nuevo día, hoy comienza una etapa llena de <b>sueños</b> e <b>ilusiones</b>.</p>
@@ -365,7 +371,7 @@ section{position:relative;container-type:inline-size}
       <a class="gbtn" href="https://www.google.com/maps/search/?api=1&amp;query=Restaurante%20Alega%20Calle%201%20%233-01%20Comuneros%20C%C3%BAcuta" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.6A2.6 2.6 0 1 1 12 6.4a2.6 2.6 0 0 1 0 5.2z"/></svg>VER UBICACIÓN</a>
     </div>
   </section>
-  <div class="lpic" role="img" aria-label="Yóselin Valeria con su vestido verde pistacho"></div>
+  <div class="lpic" role="img" aria-label="Yóselin Valeria con su vestido verde pistacho"><i class="resq tr" aria-hidden="true"></i><i class="resq bl" aria-hidden="true"></i></div>
 
 
 
