@@ -292,11 +292,49 @@ section{position:relative;container-type:inline-size}
 .ffoto .sig{font-size:15cqw;margin-top:0}
 .calonly{padding:10cqw 6% 10cqw;background:linear-gradient(rgba(252,248,236,.55),rgba(252,248,236,.55)),url(fondo_damasco.webp) center top/100% auto repeat-y,#f6f0dc}
 .calonly .calbox{position:relative;left:auto;right:auto;top:auto;margin:0 auto;background:rgba(255,253,247,.92);border:1px solid rgba(198,162,76,.55);border-radius:4cqw;padding:4cqw 7% 6cqw;box-shadow:0 2cqw 5cqw rgba(111,143,69,.18)}
-.hero,.ffoto,.faltan,.lugar,.lpic,.calonly,.gal,.pase,.conf,.cierre{box-shadow:inset 0 9cqw 8cqw -4cqw rgba(251,246,234,.95),inset 0 -9cqw 8cqw -4cqw rgba(251,246,234,.95)}
+.hero,.ffoto,.faltan,.lugar,.lpic,.calonly,.gal,.pase,.conf,.cierre,.dress,.sobres,.album{box-shadow:inset 0 9cqw 8cqw -4cqw rgba(251,246,234,.95),inset 0 -9cqw 8cqw -4cqw rgba(251,246,234,.95)}
 .hero{box-shadow:inset 0 -9cqw 8cqw -4cqw rgba(251,246,234,.95)}
 .galhead{position:relative;z-index:0;margin:0 auto 5cqw}
 .galhead::before{content:"";position:absolute;z-index:-1;inset:-3cqw 2%;background:radial-gradient(ellipse at center,rgba(255,255,255,.97) 0%,rgba(255,255,255,.9) 45%,rgba(255,255,255,.55) 63%,rgba(255,255,255,0) 76%);filter:blur(2cqw);pointer-events:none}
 .galhead .sub{margin:0;font-size:4.5cqw;color:#4a4636;font-weight:700}
+
+.dress{padding:14cqw 7% 14cqw;text-align:center;background:#f3cfcb url(fondo_saten.webp) center/cover no-repeat}
+.dbox{background:rgba(255,253,248,.88);border:1px solid rgba(198,162,76,.6);border-radius:5cqw;padding:5cqw 6% 7cqw;box-shadow:0 2cqw 6cqw rgba(160,90,90,.18)}
+.dress .ttl{font-size:12cqw}
+.dfor{font-weight:700;font-size:8cqw;letter-spacing:.3em;color:var(--oro-os);margin:2cqw 0 0;padding-left:.3em}
+.dline{width:30cqw;height:1px;margin:4cqw auto;background:linear-gradient(90deg,transparent,var(--oro),transparent)}
+.dtx{font-size:5.2cqw;line-height:1.45;color:var(--texto);margin:0}
+.dtx b{color:var(--rosa-os)}.dtx b+b,.dtx b:last-of-type{color:var(--pis-os)}
+.dcols{display:flex;justify-content:center;gap:6cqw;margin-top:5cqw}
+.dc{width:14cqw;height:14cqw;border-radius:50%;border:1.2cqw solid #fff;box-shadow:0 0 0 1px var(--oro),0 1.5cqw 3cqw rgba(0,0,0,.15);position:relative}
+.dc.r{background:linear-gradient(135deg,#f7c6cc,#e08f9c)}.dc.v{background:linear-gradient(135deg,#cfe3a8,#8fb05c)}
+.dc::after{content:"";position:absolute;left:-2cqw;right:-2cqw;top:50%;height:1.2px;background:var(--rosa-os);transform:rotate(-45deg);opacity:.85}
+.sobres{position:relative;aspect-ratio:941/1672;background:#f3cfcb url(fondo_sobre.webp) center/cover no-repeat;text-align:center}
+.sobres .stop{position:absolute;left:8%;right:8%;top:11%;background:rgba(255,253,248,.86);border:1px solid rgba(198,162,76,.55);border-radius:4cqw;padding:4cqw 6%;box-shadow:0 2cqw 5cqw rgba(160,90,90,.15)}
+.sobres .stx{font-size:5.3cqw;line-height:1.45;font-style:italic;color:var(--texto);margin:0}
+.sobres .stx b{color:var(--rosa-os);font-style:normal}
+.sobres .scard{position:absolute;left:31%;right:28%;top:40.6%;margin:0;font-size:7cqw;line-height:1.02}
+.sobres .sbot{position:absolute;left:0;right:0;top:69%}
+.sobres .gbtn{width:auto;padding:3.4cqw 9cqw}
+.rmod{position:fixed;inset:0;z-index:9000;background:rgba(40,30,25,.55);display:none;align-items:center;justify-content:center;padding:4vw;backdrop-filter:blur(3px)}
+.rmod.show{display:flex}
+.rcard{position:relative;width:min(92vw,480px);max-height:92vh;overflow:auto;background:#fffdf8;border-radius:18px;border:1px solid #e3cf9c;padding:22px 20px 24px;text-align:center;container-type:inline-size}
+.rx{position:absolute;right:10px;top:6px;border:0;background:none;font-size:30px;line-height:1;color:var(--suave);cursor:pointer}
+.rtt{font-size:11cqw;margin:0}
+.rtx{font-size:4.4cqw;color:var(--suave);margin:1cqw 0 3cqw;line-height:1.4}
+.rqr{display:block;width:62cqw;height:auto;margin:0 auto;border-radius:10px;box-shadow:0 2px 10px rgba(0,0,0,.08)}
+.rnm{font-weight:700;font-size:5.6cqw;margin:3cqw 0 0;color:var(--texto)}
+.rll{font-size:4.8cqw;margin:3cqw 0 4cqw;color:var(--suave)}
+.rll b{color:var(--texto);letter-spacing:.04em}
+.rcard .gbtn{width:auto;padding:3cqw 8cqw}
+.album{position:relative;aspect-ratio:941/1672;background:#cfe0a0 url(fondo_camara.webp) center/cover no-repeat;text-align:center}
+.album .atop{position:absolute;left:6%;right:6%;top:4%;background:rgba(255,253,248,.85);border:1px solid rgba(198,162,76,.5);border-radius:4cqw;padding:3cqw 5% 4cqw}
+.album .ttl{font-size:10.5cqw;line-height:1.1}
+.album .atx{font-size:4.3cqw;line-height:1.4;color:var(--texto);margin:1cqw 0 0;font-style:italic}
+.album .abot{position:absolute;left:0;right:0;top:64%;display:flex;flex-direction:column;align-items:center;gap:4cqw}
+.aqr{display:block;width:36cqw;padding:2.4cqw;background:#fff;border-radius:3cqw;border:1px solid var(--oro);box-shadow:0 2cqw 5cqw rgba(60,80,30,.2)}
+.aqr svg{display:block;width:100%;height:auto}
+.album .gbtn{width:auto;padding:3.2cqw 8cqw}
 </style>
 </head>
 <body class="locked">
@@ -366,6 +404,30 @@ section{position:relative;container-type:inline-size}
     </div>
   </section>
   <div class="lpic" role="img" aria-label="Yóselin Valeria con su vestido verde pistacho"></div>
+  <section class="dress reveal" aria-label="Código de vestimenta">
+    <div class="dbox rv">
+      <p class="scr pis ttl">Código de vestimenta</p>
+      <p class="dfor">FORMAL</p>
+      <div class="dline"></div>
+      <p class="dtx">Con cariño, los colores <b>rosa</b> y <b>verde</b><br>se reservan para la quinceañera</p>
+      <div class="dcols"><span class="dc r" title="Rosa"></span><span class="dc v" title="Verde"></span></div>
+    </div>
+  </section>
+  <section class="sobres reveal" aria-label="Lluvia de sobres">
+    <div class="stop rv"><p class="stx">Tu presencia es el mejor regalo que puedo recibir. Si deseas tener un detalle conmigo, habrá <b>lluvia de sobres</b>.</p></div>
+    <p class="scr rosa scard">Lluvia<br>de sobres</p>
+    <div class="sbot rv"><button class="gbtn" type="button" onclick="abrirRegalo()"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M3 12h18M12 8v13M12 8c-1.5-3-5-4-5-1.5S10 8 12 8zm0 0c1.5-3 5-4 5-1.5S14 8 12 8z"/></svg>VER DETALLE</button></div>
+  </section>
+  <div class="rmod" id="rmod" role="dialog" aria-modal="true" aria-label="Detalle para regalo" onclick="if(event.target===this)cerrarRegalo()">
+    <div class="rcard">
+      <button class="rx" type="button" aria-label="Cerrar" onclick="cerrarRegalo()">×</button>
+      <p class="scr rosa rtt">Un detalle con cariño</p>
+      <p class="rtx">Si deseas enviar tu regalo, puedes escanear el código QR o usar la llave Bre-B.</p>
+      <img class="rqr" src="qr_breb.png" alt="Código QR Bre-B de Rocio Caicedo, llave 311 856 8187" width="490" height="776">
+      <p class="rll">Llave Bre-B · <b>311 856 8187</b></p>
+      <button class="gbtn" type="button" onclick="copiarLlave(this)">COPIAR LLAVE</button>
+    </div>
+  </div>
 
 
 
@@ -418,6 +480,14 @@ section{position:relative;container-type:inline-size}
       <textarea id="confMensaje" placeholder="Escríbele unas palabras…"></textarea>
       <p class="cmsg" id="confMsg"></p>
       <button class="gbtn" onclick="enviarConfirmacion()"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2z"/></svg>CONFIRMAR POR WHATSAPP</button>
+    </div>
+  </section>
+  <section class="album reveal" aria-label="Álbum de fotos compartido">
+    <div class="atop rv"><p class="scr pis ttl">Álbum de recuerdos</p>
+    <p class="atx">Quiero ver la fiesta a través de tus ojos:<br>sube aquí tus fotos y videos de la noche.</p></div>
+    <div class="abot rv">
+      <a class="aqr" href="https://photos.app.goo.gl/SjuDjLbKe43LqQci9" target="_blank" rel="noopener" aria-label="Abrir el álbum compartido"><svg viewBox="0 0 41 41" shape-rendering="crispEdges"><rect width="41" height="41" fill="#fff"/><path fill="#3f5a22" d="M2 2h1v1h-1zM3 2h1v1h-1zM4 2h1v1h-1zM5 2h1v1h-1zM6 2h1v1h-1zM7 2h1v1h-1zM8 2h1v1h-1zM11 2h1v1h-1zM13 2h1v1h-1zM14 2h1v1h-1zM18 2h1v1h-1zM20 2h1v1h-1zM21 2h1v1h-1zM24 2h1v1h-1zM27 2h1v1h-1zM28 2h1v1h-1zM30 2h1v1h-1zM32 2h1v1h-1zM33 2h1v1h-1zM34 2h1v1h-1zM35 2h1v1h-1zM36 2h1v1h-1zM37 2h1v1h-1zM38 2h1v1h-1zM2 3h1v1h-1zM8 3h1v1h-1zM10 3h1v1h-1zM11 3h1v1h-1zM14 3h1v1h-1zM15 3h1v1h-1zM17 3h1v1h-1zM19 3h1v1h-1zM20 3h1v1h-1zM21 3h1v1h-1zM22 3h1v1h-1zM25 3h1v1h-1zM28 3h1v1h-1zM32 3h1v1h-1zM38 3h1v1h-1zM2 4h1v1h-1zM4 4h1v1h-1zM5 4h1v1h-1zM6 4h1v1h-1zM8 4h1v1h-1zM10 4h1v1h-1zM11 4h1v1h-1zM13 4h1v1h-1zM19 4h1v1h-1zM21 4h1v1h-1zM22 4h1v1h-1zM24 4h1v1h-1zM25 4h1v1h-1zM27 4h1v1h-1zM29 4h1v1h-1zM30 4h1v1h-1zM32 4h1v1h-1zM34 4h1v1h-1zM35 4h1v1h-1zM36 4h1v1h-1zM38 4h1v1h-1zM2 5h1v1h-1zM4 5h1v1h-1zM5 5h1v1h-1zM6 5h1v1h-1zM8 5h1v1h-1zM10 5h1v1h-1zM13 5h1v1h-1zM14 5h1v1h-1zM16 5h1v1h-1zM17 5h1v1h-1zM19 5h1v1h-1zM20 5h1v1h-1zM21 5h1v1h-1zM22 5h1v1h-1zM24 5h1v1h-1zM28 5h1v1h-1zM32 5h1v1h-1zM34 5h1v1h-1zM35 5h1v1h-1zM36 5h1v1h-1zM38 5h1v1h-1zM2 6h1v1h-1zM4 6h1v1h-1zM5 6h1v1h-1zM6 6h1v1h-1zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM17 6h1v1h-1zM19 6h1v1h-1zM22 6h1v1h-1zM23 6h1v1h-1zM24 6h1v1h-1zM26 6h1v1h-1zM27 6h1v1h-1zM28 6h1v1h-1zM30 6h1v1h-1zM32 6h1v1h-1zM34 6h1v1h-1zM35 6h1v1h-1zM36 6h1v1h-1zM38 6h1v1h-1zM2 7h1v1h-1zM8 7h1v1h-1zM10 7h1v1h-1zM11 7h1v1h-1zM13 7h1v1h-1zM14 7h1v1h-1zM19 7h1v1h-1zM20 7h1v1h-1zM24 7h1v1h-1zM26 7h1v1h-1zM27 7h1v1h-1zM30 7h1v1h-1zM32 7h1v1h-1zM38 7h1v1h-1zM2 8h1v1h-1zM3 8h1v1h-1zM4 8h1v1h-1zM5 8h1v1h-1zM6 8h1v1h-1zM7 8h1v1h-1zM8 8h1v1h-1zM10 8h1v1h-1zM12 8h1v1h-1zM14 8h1v1h-1zM16 8h1v1h-1zM18 8h1v1h-1zM20 8h1v1h-1zM22 8h1v1h-1zM24 8h1v1h-1zM26 8h1v1h-1zM28 8h1v1h-1zM30 8h1v1h-1zM32 8h1v1h-1zM33 8h1v1h-1zM34 8h1v1h-1zM35 8h1v1h-1zM36 8h1v1h-1zM37 8h1v1h-1zM38 8h1v1h-1zM11 9h1v1h-1zM12 9h1v1h-1zM13 9h1v1h-1zM14 9h1v1h-1zM19 9h1v1h-1zM21 9h1v1h-1zM24 9h1v1h-1zM26 9h1v1h-1zM28 9h1v1h-1zM29 9h1v1h-1zM30 9h1v1h-1zM4 10h1v1h-1zM7 10h1v1h-1zM8 10h1v1h-1zM9 10h1v1h-1zM10 10h1v1h-1zM12 10h1v1h-1zM13 10h1v1h-1zM14 10h1v1h-1zM15 10h1v1h-1zM16 10h1v1h-1zM17 10h1v1h-1zM18 10h1v1h-1zM20 10h1v1h-1zM21 10h1v1h-1zM23 10h1v1h-1zM24 10h1v1h-1zM30 10h1v1h-1zM31 10h1v1h-1zM33 10h1v1h-1zM34 10h1v1h-1zM35 10h1v1h-1zM36 10h1v1h-1zM37 10h1v1h-1zM3 11h1v1h-1zM4 11h1v1h-1zM6 11h1v1h-1zM9 11h1v1h-1zM10 11h1v1h-1zM11 11h1v1h-1zM13 11h1v1h-1zM14 11h1v1h-1zM16 11h1v1h-1zM19 11h1v1h-1zM21 11h1v1h-1zM22 11h1v1h-1zM24 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM30 11h1v1h-1zM33 11h1v1h-1zM36 11h1v1h-1zM38 11h1v1h-1zM3 12h1v1h-1zM5 12h1v1h-1zM7 12h1v1h-1zM8 12h1v1h-1zM9 12h1v1h-1zM10 12h1v1h-1zM12 12h1v1h-1zM18 12h1v1h-1zM19 12h1v1h-1zM22 12h1v1h-1zM25 12h1v1h-1zM29 12h1v1h-1zM31 12h1v1h-1zM32 12h1v1h-1zM37 12h1v1h-1zM38 12h1v1h-1zM4 13h1v1h-1zM5 13h1v1h-1zM7 13h1v1h-1zM9 13h1v1h-1zM10 13h1v1h-1zM13 13h1v1h-1zM14 13h1v1h-1zM17 13h1v1h-1zM19 13h1v1h-1zM20 13h1v1h-1zM22 13h1v1h-1zM25 13h1v1h-1zM28 13h1v1h-1zM35 13h1v1h-1zM37 13h1v1h-1zM38 13h1v1h-1zM2 14h1v1h-1zM4 14h1v1h-1zM7 14h1v1h-1zM8 14h1v1h-1zM11 14h1v1h-1zM13 14h1v1h-1zM14 14h1v1h-1zM16 14h1v1h-1zM17 14h1v1h-1zM21 14h1v1h-1zM23 14h1v1h-1zM25 14h1v1h-1zM26 14h1v1h-1zM29 14h1v1h-1zM32 14h1v1h-1zM33 14h1v1h-1zM35 14h1v1h-1zM3 15h1v1h-1zM7 15h1v1h-1zM10 15h1v1h-1zM13 15h1v1h-1zM14 15h1v1h-1zM15 15h1v1h-1zM21 15h1v1h-1zM22 15h1v1h-1zM23 15h1v1h-1zM24 15h1v1h-1zM25 15h1v1h-1zM26 15h1v1h-1zM27 15h1v1h-1zM28 15h1v1h-1zM29 15h1v1h-1zM30 15h1v1h-1zM31 15h1v1h-1zM32 15h1v1h-1zM36 15h1v1h-1zM37 15h1v1h-1zM38 15h1v1h-1zM5 16h1v1h-1zM6 16h1v1h-1zM8 16h1v1h-1zM10 16h1v1h-1zM12 16h1v1h-1zM13 16h1v1h-1zM15 16h1v1h-1zM16 16h1v1h-1zM19 16h1v1h-1zM24 16h1v1h-1zM25 16h1v1h-1zM26 16h1v1h-1zM29 16h1v1h-1zM30 16h1v1h-1zM33 16h1v1h-1zM34 16h1v1h-1zM35 16h1v1h-1zM36 16h1v1h-1zM38 16h1v1h-1zM5 17h1v1h-1zM7 17h1v1h-1zM11 17h1v1h-1zM13 17h1v1h-1zM18 17h1v1h-1zM21 17h1v1h-1zM25 17h1v1h-1zM29 17h1v1h-1zM32 17h1v1h-1zM33 17h1v1h-1zM34 17h1v1h-1zM35 17h1v1h-1zM37 17h1v1h-1zM38 17h1v1h-1zM3 18h1v1h-1zM6 18h1v1h-1zM8 18h1v1h-1zM11 18h1v1h-1zM17 18h1v1h-1zM23 18h1v1h-1zM24 18h1v1h-1zM25 18h1v1h-1zM26 18h1v1h-1zM32 18h1v1h-1zM33 18h1v1h-1zM2 19h1v1h-1zM4 19h1v1h-1zM5 19h1v1h-1zM7 19h1v1h-1zM11 19h1v1h-1zM13 19h1v1h-1zM14 19h1v1h-1zM15 19h1v1h-1zM18 19h1v1h-1zM22 19h1v1h-1zM23 19h1v1h-1zM25 19h1v1h-1zM26 19h1v1h-1zM29 19h1v1h-1zM30 19h1v1h-1zM32 19h1v1h-1zM35 19h1v1h-1zM38 19h1v1h-1zM3 20h1v1h-1zM5 20h1v1h-1zM7 20h1v1h-1zM8 20h1v1h-1zM10 20h1v1h-1zM14 20h1v1h-1zM15 20h1v1h-1zM17 20h1v1h-1zM20 20h1v1h-1zM24 20h1v1h-1zM26 20h1v1h-1zM27 20h1v1h-1zM29 20h1v1h-1zM30 20h1v1h-1zM35 20h1v1h-1zM36 20h1v1h-1zM38 20h1v1h-1zM3 21h1v1h-1zM6 21h1v1h-1zM9 21h1v1h-1zM10 21h1v1h-1zM12 21h1v1h-1zM17 21h1v1h-1zM19 21h1v1h-1zM20 21h1v1h-1zM24 21h1v1h-1zM25 21h1v1h-1zM31 21h1v1h-1zM32 21h1v1h-1zM35 21h1v1h-1zM37 21h1v1h-1zM38 21h1v1h-1zM2 22h1v1h-1zM4 22h1v1h-1zM5 22h1v1h-1zM6 22h1v1h-1zM8 22h1v1h-1zM11 22h1v1h-1zM13 22h1v1h-1zM15 22h1v1h-1zM16 22h1v1h-1zM17 22h1v1h-1zM18 22h1v1h-1zM19 22h1v1h-1zM25 22h1v1h-1zM29 22h1v1h-1zM30 22h1v1h-1zM32 22h1v1h-1zM35 22h1v1h-1zM37 22h1v1h-1zM3 23h1v1h-1zM4 23h1v1h-1zM5 23h1v1h-1zM7 23h1v1h-1zM10 23h1v1h-1zM11 23h1v1h-1zM13 23h1v1h-1zM15 23h1v1h-1zM16 23h1v1h-1zM17 23h1v1h-1zM18 23h1v1h-1zM19 23h1v1h-1zM21 23h1v1h-1zM23 23h1v1h-1zM25 23h1v1h-1zM26 23h1v1h-1zM27 23h1v1h-1zM29 23h1v1h-1zM31 23h1v1h-1zM33 23h1v1h-1zM35 23h1v1h-1zM36 23h1v1h-1zM4 24h1v1h-1zM8 24h1v1h-1zM9 24h1v1h-1zM10 24h1v1h-1zM11 24h1v1h-1zM13 24h1v1h-1zM15 24h1v1h-1zM16 24h1v1h-1zM17 24h1v1h-1zM21 24h1v1h-1zM24 24h1v1h-1zM25 24h1v1h-1zM26 24h1v1h-1zM27 24h1v1h-1zM28 24h1v1h-1zM29 24h1v1h-1zM30 24h1v1h-1zM33 24h1v1h-1zM34 24h1v1h-1zM35 24h1v1h-1zM38 24h1v1h-1zM3 25h1v1h-1zM4 25h1v1h-1zM5 25h1v1h-1zM7 25h1v1h-1zM10 25h1v1h-1zM12 25h1v1h-1zM17 25h1v1h-1zM18 25h1v1h-1zM20 25h1v1h-1zM22 25h1v1h-1zM23 25h1v1h-1zM26 25h1v1h-1zM28 25h1v1h-1zM29 25h1v1h-1zM33 25h1v1h-1zM35 25h1v1h-1zM38 25h1v1h-1zM2 26h1v1h-1zM8 26h1v1h-1zM10 26h1v1h-1zM11 26h1v1h-1zM12 26h1v1h-1zM13 26h1v1h-1zM17 26h1v1h-1zM18 26h1v1h-1zM19 26h1v1h-1zM20 26h1v1h-1zM22 26h1v1h-1zM24 26h1v1h-1zM25 26h1v1h-1zM26 26h1v1h-1zM28 26h1v1h-1zM32 26h1v1h-1zM35 26h1v1h-1zM37 26h1v1h-1zM38 26h1v1h-1zM4 27h1v1h-1zM6 27h1v1h-1zM7 27h1v1h-1zM11 27h1v1h-1zM12 27h1v1h-1zM13 27h1v1h-1zM14 27h1v1h-1zM15 27h1v1h-1zM16 27h1v1h-1zM19 27h1v1h-1zM20 27h1v1h-1zM24 27h1v1h-1zM26 27h1v1h-1zM28 27h1v1h-1zM30 27h1v1h-1zM31 27h1v1h-1zM32 27h1v1h-1zM35 27h1v1h-1zM38 27h1v1h-1zM2 28h1v1h-1zM3 28h1v1h-1zM4 28h1v1h-1zM5 28h1v1h-1zM6 28h1v1h-1zM7 28h1v1h-1zM8 28h1v1h-1zM9 28h1v1h-1zM10 28h1v1h-1zM12 28h1v1h-1zM14 28h1v1h-1zM16 28h1v1h-1zM17 28h1v1h-1zM18 28h1v1h-1zM19 28h1v1h-1zM20 28h1v1h-1zM23 28h1v1h-1zM24 28h1v1h-1zM26 28h1v1h-1zM27 28h1v1h-1zM28 28h1v1h-1zM29 28h1v1h-1zM31 28h1v1h-1zM32 28h1v1h-1zM33 28h1v1h-1zM34 28h1v1h-1zM36 28h1v1h-1zM38 28h1v1h-1zM7 29h1v1h-1zM9 29h1v1h-1zM11 29h1v1h-1zM12 29h1v1h-1zM15 29h1v1h-1zM18 29h1v1h-1zM21 29h1v1h-1zM22 29h1v1h-1zM25 29h1v1h-1zM26 29h1v1h-1zM31 29h1v1h-1zM32 29h1v1h-1zM33 29h1v1h-1zM37 29h1v1h-1zM38 29h1v1h-1zM2 30h1v1h-1zM3 30h1v1h-1zM5 30h1v1h-1zM6 30h1v1h-1zM7 30h1v1h-1zM8 30h1v1h-1zM9 30h1v1h-1zM11 30h1v1h-1zM12 30h1v1h-1zM14 30h1v1h-1zM15 30h1v1h-1zM17 30h1v1h-1zM20 30h1v1h-1zM21 30h1v1h-1zM22 30h1v1h-1zM23 30h1v1h-1zM26 30h1v1h-1zM29 30h1v1h-1zM30 30h1v1h-1zM31 30h1v1h-1zM32 30h1v1h-1zM33 30h1v1h-1zM34 30h1v1h-1zM10 31h1v1h-1zM11 31h1v1h-1zM13 31h1v1h-1zM14 31h1v1h-1zM15 31h1v1h-1zM18 31h1v1h-1zM20 31h1v1h-1zM21 31h1v1h-1zM24 31h1v1h-1zM25 31h1v1h-1zM26 31h1v1h-1zM30 31h1v1h-1zM34 31h1v1h-1zM35 31h1v1h-1zM38 31h1v1h-1zM2 32h1v1h-1zM3 32h1v1h-1zM4 32h1v1h-1zM5 32h1v1h-1zM6 32h1v1h-1zM7 32h1v1h-1zM8 32h1v1h-1zM10 32h1v1h-1zM13 32h1v1h-1zM15 32h1v1h-1zM16 32h1v1h-1zM17 32h1v1h-1zM18 32h1v1h-1zM20 32h1v1h-1zM21 32h1v1h-1zM22 32h1v1h-1zM23 32h1v1h-1zM25 32h1v1h-1zM26 32h1v1h-1zM30 32h1v1h-1zM32 32h1v1h-1zM34 32h1v1h-1zM35 32h1v1h-1zM36 32h1v1h-1zM38 32h1v1h-1zM2 33h1v1h-1zM8 33h1v1h-1zM10 33h1v1h-1zM13 33h1v1h-1zM17 33h1v1h-1zM18 33h1v1h-1zM20 33h1v1h-1zM24 33h1v1h-1zM26 33h1v1h-1zM28 33h1v1h-1zM29 33h1v1h-1zM30 33h1v1h-1zM34 33h1v1h-1zM35 33h1v1h-1zM2 34h1v1h-1zM4 34h1v1h-1zM5 34h1v1h-1zM6 34h1v1h-1zM8 34h1v1h-1zM13 34h1v1h-1zM15 34h1v1h-1zM18 34h1v1h-1zM19 34h1v1h-1zM21 34h1v1h-1zM22 34h1v1h-1zM23 34h1v1h-1zM24 34h1v1h-1zM26 34h1v1h-1zM29 34h1v1h-1zM30 34h1v1h-1zM31 34h1v1h-1zM32 34h1v1h-1zM33 34h1v1h-1zM34 34h1v1h-1zM37 34h1v1h-1zM2 35h1v1h-1zM4 35h1v1h-1zM5 35h1v1h-1zM6 35h1v1h-1zM8 35h1v1h-1zM11 35h1v1h-1zM13 35h1v1h-1zM15 35h1v1h-1zM21 35h1v1h-1zM27 35h1v1h-1zM29 35h1v1h-1zM30 35h1v1h-1zM34 35h1v1h-1zM35 35h1v1h-1zM36 35h1v1h-1zM38 35h1v1h-1zM2 36h1v1h-1zM4 36h1v1h-1zM5 36h1v1h-1zM6 36h1v1h-1zM8 36h1v1h-1zM10 36h1v1h-1zM11 36h1v1h-1zM13 36h1v1h-1zM16 36h1v1h-1zM17 36h1v1h-1zM20 36h1v1h-1zM25 36h1v1h-1zM28 36h1v1h-1zM29 36h1v1h-1zM30 36h1v1h-1zM34 36h1v1h-1zM37 36h1v1h-1zM38 36h1v1h-1zM2 37h1v1h-1zM8 37h1v1h-1zM12 37h1v1h-1zM13 37h1v1h-1zM15 37h1v1h-1zM17 37h1v1h-1zM19 37h1v1h-1zM20 37h1v1h-1zM21 37h1v1h-1zM22 37h1v1h-1zM24 37h1v1h-1zM29 37h1v1h-1zM30 37h1v1h-1zM33 37h1v1h-1zM34 37h1v1h-1zM35 37h1v1h-1zM2 38h1v1h-1zM3 38h1v1h-1zM4 38h1v1h-1zM5 38h1v1h-1zM6 38h1v1h-1zM7 38h1v1h-1zM8 38h1v1h-1zM11 38h1v1h-1zM12 38h1v1h-1zM13 38h1v1h-1zM17 38h1v1h-1zM21 38h1v1h-1zM24 38h1v1h-1zM26 38h1v1h-1zM27 38h1v1h-1zM30 38h1v1h-1zM32 38h1v1h-1zM34 38h1v1h-1zM38 38h1v1h-1z"/></svg></a>
+      <a class="gbtn" href="https://photos.app.goo.gl/SjuDjLbKe43LqQci9" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 8h3l2-3h6l2 3h3v11H4z"/><circle cx="12" cy="13" r="3.5"/></svg>SUBIR MIS FOTOS</a>
     </div>
   </section>
 
@@ -499,6 +569,10 @@ function lbGo(d){lbI=(lbI+d+slides.length)%slides.length;lbPaint();}
 function closeLb(){$('lb').classList.remove('show');carShow(carI,false);}
 document.addEventListener('keydown',e=>{if(!$('lb').classList.contains('show'))return;if(e.key==='Escape')closeLb();if(e.key==='ArrowRight')lbGo(1);if(e.key==='ArrowLeft')lbGo(-1);});
 
+
+function abrirRegalo(){$('rmod').classList.add('show');}
+function cerrarRegalo(){$('rmod').classList.remove('show');}
+function copiarLlave(b){const v='3118568187';const ok=()=>{const o=b.textContent;b.textContent='¡LLAVE COPIADA!';setTimeout(()=>b.textContent=o,1800)};if(navigator.clipboard)navigator.clipboard.writeText(v).then(ok,f);else f();function f(){const x=document.createElement('textarea');x.value=v;document.body.appendChild(x);x.select();try{document.execCommand('copy')}catch(e){}x.remove();ok()}}
 /* confirmación */
 let asisteVal='';
 function pickOpt(b){document.querySelectorAll('.opt').forEach(o=>{o.classList.remove('sel');o.setAttribute('aria-checked','false');});b.classList.add('sel');b.setAttribute('aria-checked','true');asisteVal=b.dataset.v;$('cantWrap').hidden=!((PASES>1||LIBRE)&&asisteVal.startsWith('Sí'));}
